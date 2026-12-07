@@ -7,6 +7,15 @@ Measurement instruments pointed at different failure modes.
 
 Live at **<https://softwareobservatory.com>**.
 
+**This GitHub tree is a stale snapshot, not the source of truth.** The live
+site is built from the gitea lineage (`abrahms/softwareobservatory`) and
+verified there by a commit stamp: `https://softwareobservatory.com/build.json`
+names the commit it is serving, and the publish job refuses to call a deploy
+successful unless the served copy carries it. The two trees diverged at
+`5ccfe08` and differ by tens of files, including the sensor data: this tree
+still carries a `real-user-monitoring` sensor that the served catalog does
+not. Work lands on the gitea lineage; changes here do not reach the site.
+
 Built and maintained by [Justin Abrahms](https://justin.abrah.ms/).
 
 The central question the catalog tries to organize:
